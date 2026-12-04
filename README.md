@@ -1,6 +1,6 @@
 # CogniUX - AI Powered Cognitive Load Analyser
 
-**Live demo:** https://cogniux-frontend.onrender.com/
+**Live demo:** https://cogniux-frontend-42md.onrender.com/
 
 CogniUX analyses a screenshot of any user interface and estimates how much mental effort
 (cognitive load) it demands from a user. It scores the design, highlights the problem
