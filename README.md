@@ -126,4 +126,4 @@ Or deploy both at once with **New > Blueprint** using `render.yaml`.
 
 ## Author
 
-Adhithya Subramaniam
+Adhithya Subramaniam , Arsath Barvez , Ebramsha , Gobidurai
